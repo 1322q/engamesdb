@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://1322q.github.io/engamesdb/sitemap.xml
